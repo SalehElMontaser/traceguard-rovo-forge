@@ -1,0 +1,15 @@
+{
+  "name": "traceguard-rovo-forge",
+  "version": "1.0.0",
+  "description": "TraceGuard Rovo: Jira & Atlassian MCP Safety Compliance Copilot for Codegeist 2026",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "lint": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^4.1.0",
+    "@forge/kvs": "^1.0.0",
+    "@forge/resolver": "^1.6.0"
+  }
+}
