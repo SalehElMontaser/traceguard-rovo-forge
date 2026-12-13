@@ -60,9 +60,9 @@ modules:
       handler: index.mcpHandler
 
 app:
-  id: ari:cloud:ecosystem::app/7f8a9d2e-4c1b-4e9a-8f3d-2a5b6c7d8e9f
+  id: ari:cloud:ecosystem::app/79f6ba51-54cf-4ebb-b8f0-d6c7d7d31bc5
   runtime:
-    name: nodejs20.x
+    name: nodejs22.x
 
 permissions:
   scopes:
